@@ -8,9 +8,9 @@
 -->
 <aspectj>
     <aspects>
-        <aspect name="io.github.yourname.timetravel.aspect.TimeTravelAspect"/>
+        <aspect name="io.github.ngquangdat.timetravel.aspect.TimeTravelAspect"/>
     </aspects>
     <weaver>
-        <include within="io.github.yourname.timetravel.aspect..*"/>
+        <include within="io.github.ngquangdat.timetravel.aspect..*"/>
     </weaver>
 </aspectj>

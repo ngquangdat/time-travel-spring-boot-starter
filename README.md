@@ -42,7 +42,7 @@ SET enabled = true, travel_mode = 'FROZEN', target_time = '2027-02-01 00:00:00';
 
 ```xml
 <dependency>
-    <groupId>io.github.yourname</groupId>
+    <groupId>io.github.ngquangdat</groupId>
     <artifactId>time-travel-spring-boot-starter</artifactId>
     <version>0.1.0-SNAPSHOT</version>
 </dependency>
@@ -240,7 +240,7 @@ values). It is written by a database trigger, so edits made from any SQL client 
 | `time-travel.datasource.url` / `username` / `password` | `spring.datasource.*` | Where the tables live. Set these when the application has several data sources. |
 
 To create the tables yourself, set `init-schema=false` and run `schema-postgresql.sql` or `schema-oracle.sql`
-from the jar (`io/github/yourname/timetravel/`).
+from the jar (`io/github/ngquangdat/timetravel/`).
 
 ## What is covered
 
@@ -310,10 +310,10 @@ while you change the override row.
 
 ## Publishing
 
-`io.github.yourname` is a placeholder for the group id and the root Java package. Before publishing to
-Maven Central, replace it with a namespace you have verified (your own domain, or
-`io.github.<your GitHub account>`), and add a license, SCM and developer details, source and javadoc jars,
-and GPG signing to the POM.
+The group id and root Java package are `io.github.ngquangdat`, the Maven Central namespace that belongs to
+the GitHub account hosting this repository. Still to do before a first release to Maven Central: verify the
+namespace with Sonatype, and add a license, SCM and developer details, source and javadoc jars, and GPG
+signing to the POM.
 
 ## Contributing
 

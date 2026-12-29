@@ -9,9 +9,9 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.context.ApplicationContext;
 
-import io.github.yourname.timetravel.TimeTravel;
-import io.github.yourname.timetravel.autoconfigure.TimeTravelBootstrap;
-import io.github.yourname.timetravel.sql.TimeTravelDataSource;
+import io.github.ngquangdat.timetravel.TimeTravel;
+import io.github.ngquangdat.timetravel.autoconfigure.TimeTravelBootstrap;
+import io.github.ngquangdat.timetravel.sql.TimeTravelDataSource;
 
 /**
  * The production shape: the starter is on the classpath but time-travel.enabled is left at its default.

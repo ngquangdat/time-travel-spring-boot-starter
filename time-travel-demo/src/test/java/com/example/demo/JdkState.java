@@ -11,7 +11,7 @@ final class JdkState {
     /** The library's hook class only exists in the bootstrap class loader once the JDK clock has been patched. */
     static boolean clockIsPatched() {
         try {
-            Class.forName("io.github.yourname.timetravel.boot.ClockHook", false, null);
+            Class.forName("io.github.ngquangdat.timetravel.boot.ClockHook", false, null);
             return true;
         } catch (ClassNotFoundException e) {
             return false;

@@ -21,7 +21,7 @@ import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.jdbc.core.JdbcTemplate;
 
-import io.github.yourname.timetravel.sql.TimeTravelDataSource;
+import io.github.ngquangdat.timetravel.sql.TimeTravelDataSource;
 
 /**
  * End-to-end on a real PostgreSQL: the application code under src/main is unmodified legacy-style code, and
