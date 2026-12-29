@@ -1,0 +1,11 @@
+<!DOCTYPE aspectj PUBLIC "-//AspectJ//DTD//EN" "https://www.eclipse.org/aspectj/dtd/aspectj.dtd">
+<!--
+  Only read when the JVM runs with -javaagent:aspectjweaver.jar (the optional AspectJ way): which packages
+  get their now() calls replaced. Without the agent this file does nothing and can be left out.
+  Do not weave connection pools, web servers or TLS code: they need the real clock for timeouts.
+-->
+<aspectj>
+    <weaver>
+        <include within="com.example.demo..*"/>
+    </weaver>
+</aspectj>

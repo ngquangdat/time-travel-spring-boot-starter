@@ -1,0 +1,16 @@
+<!DOCTYPE aspectj PUBLIC "-//AspectJ//DTD//EN" "https://www.eclipse.org/aspectj/dtd/aspectj.dtd">
+<!--
+  Registers the aspect for AspectJ load-time weaving.
+
+  The aspect's own package must be woven so the weaver can finish the annotation-style aspect.
+  Application packages are NOT listed here on purpose: add your own META-INF/aop.xml with
+  <weaver><include within="com.mycompany..*"/></weaver>. AspectJ merges all aop.xml files it finds.
+-->
+<aspectj>
+    <aspects>
+        <aspect name="io.github.yourname.timetravel.aspect.TimeTravelAspect"/>
+    </aspects>
+    <weaver>
+        <include within="io.github.yourname.timetravel.aspect..*"/>
+    </weaver>
+</aspectj>

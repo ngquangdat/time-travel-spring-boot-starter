@@ -1,0 +1,23 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/demo
+    username: demo
+    password: demo
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+
+# Off by default, so a production deployment that never sets it is unaffected.
+time-travel:
+  enabled: false
+
+---
+# Run with -Dspring.profiles.active=dev. No JVM option is needed.
+spring:
+  config:
+    activate:
+      on-profile: dev
+
+time-travel:
+  enabled: true
