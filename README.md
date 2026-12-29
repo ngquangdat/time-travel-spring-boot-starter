@@ -312,10 +312,14 @@ while you change the override row.
 
 The group id and root Java package are `io.github.ngquangdat`, the Maven Central namespace that belongs to
 the GitHub account hosting this repository. Still to do before a first release to Maven Central: verify the
-namespace with Sonatype, and add a license, SCM and developer details, source and javadoc jars, and GPG
-signing to the POM.
+namespace with Sonatype, and add SCM and developer details, source and javadoc jars, and GPG signing to the
+POM.
 
 ## Contributing
 
 Issues and pull requests are welcome. Adding a database means: a `Database` enum entry (lookup and trace
 SQL), a `schema-<db>.sql` script, and a `SqlRewriter` subclass with its unit tests.
+
+## License
+
+Licensed under the [Apache License, Version 2.0](LICENSE).

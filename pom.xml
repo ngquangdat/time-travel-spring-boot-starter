@@ -9,6 +9,15 @@
     <version>0.1.0-SNAPSHOT</version>
     <packaging>pom</packaging>
     <name>time-travel</name>
+    <url>https://github.com/ngquangdat/time-travel-spring-boot-starter</url>
+
+    <licenses>
+        <license>
+            <name>Apache License, Version 2.0</name>
+            <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
+            <distribution>repo</distribution>
+        </license>
+    </licenses>
 
     <modules>
         <module>time-travel-spring-boot-starter</module>
