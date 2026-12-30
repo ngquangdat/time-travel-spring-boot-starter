@@ -72,10 +72,16 @@ That is all. Start the application the way you always do. At startup the starter
 
 ### `System.currentTimeMillis()`
 
-That method is built into the JVM and cannot be patched, and every library uses it for timeouts. So the
-starter rewrites its *call sites*, and only in your application's own classes: the packages Spring Boot
-detects (where `@SpringBootApplication` is), or `time-travel.scope.include-packages` when you set it. Calls
-made from libraries keep the real time.
+Overridden in your application's own classes, with nothing to configure: a direct call such as
+`long now = System.currentTimeMillis();` returns the overridden time, and is traced like any other call.
+
+How: the method itself is built into the JVM and cannot be patched the way the JDK clock is, so the starter
+rewrites the *calls* to it instead, in the classes of your application as they load. "Your application" means
+the packages Spring Boot detects (where `@SpringBootApplication` is), or `time-travel.scope.include-packages`
+when you set it.
+
+Calls made from libraries keep the real time, on purpose: every library uses this method for timeouts,
+connection pools and retries, and those must keep running on the real clock.
 
 Not reached: the method reference `System::currentTimeMillis`, and classes outside those packages. Add the
 package to `include-packages`, or use AspectJ weaving for it.
