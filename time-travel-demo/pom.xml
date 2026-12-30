@@ -14,12 +14,14 @@
 
     <groupId>io.github.ngquangdat</groupId>
     <artifactId>time-travel-demo</artifactId>
-    <version>0.1.0-SNAPSHOT</version>
+    <version>0.1.0</version>
     <name>time-travel-demo</name>
     <description>Demo and integration tests: JPA/Hibernate, MyBatis and JdbcTemplate on PostgreSQL</description>
 
     <properties>
         <java.version>17</java.version>
+        <!-- The demo is never published. -->
+        <maven.deploy.skip>true</maven.deploy.skip>
         <mybatis-starter.version>3.0.4</mybatis-starter.version>
         <embedded-postgres.version>2.1.0</embedded-postgres.version>
         <embedded-postgres-binaries.version>16.6.0</embedded-postgres-binaries.version>

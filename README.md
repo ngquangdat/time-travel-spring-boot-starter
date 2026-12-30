@@ -44,7 +44,7 @@ SET enabled = true, travel_mode = 'FROZEN', target_time = '2027-02-01 00:00:00';
 <dependency>
     <groupId>io.github.ngquangdat</groupId>
     <artifactId>time-travel-spring-boot-starter</artifactId>
-    <version>0.1.0-SNAPSHOT</version>
+    <version>0.1.0</version>
 </dependency>
 ```
 
@@ -311,9 +311,27 @@ while you change the override row.
 ## Publishing
 
 The group id and root Java package are `io.github.ngquangdat`, the Maven Central namespace that belongs to
-the GitHub account hosting this repository. Still to do before a first release to Maven Central: verify the
-namespace with Sonatype, and add SCM and developer details, source and javadoc jars, and GPG signing to the
-POM.
+the GitHub account hosting this repository. The `release` profile adds what Maven Central requires: source
+and javadoc jars, GPG signatures and the upload to the Central Portal.
+
+One-time setup on the releasing machine:
+
+1. Sign in at [central.sonatype.com](https://central.sonatype.com) with the GitHub account, which verifies
+   the `io.github.ngquangdat` namespace, and generate a user token.
+2. Put the token in `~/.m2/settings.xml` as a `<server>` with the id `central`.
+3. Install GnuPG, create a key and send its public part to a key server (`keyserver.ubuntu.com`).
+
+Each release:
+
+1. Set the release version (no `-SNAPSHOT`) in the three POMs and commit.
+2. Build, sign and upload the parent and the starter (the demo is never published):
+
+   ```bash
+   mvn -Prelease -pl .,time-travel-spring-boot-starter deploy
+   ```
+
+3. Review the deployment in the Central Portal and press **Publish**. A published version can never be
+   changed or removed.
 
 ## Contributing
 
